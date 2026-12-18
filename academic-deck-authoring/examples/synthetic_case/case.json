@@ -1,0 +1,16 @@
+{
+  "case_id": "SYN-GEN-001",
+  "task_instruction": "Turn the paper into an 8-slide lab-meeting deck for 10 minutes using the supplied template.",
+  "output_contract": [
+    "case_id",
+    "status",
+    "editable_source",
+    "export_artifact",
+    "content_map",
+    "compliance_checks",
+    "exceptions",
+    "slide_plan",
+    "time_plan",
+    "change_log"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "mode": "generate",
+  "template": "artifacts/target-template.pptx",
+  "base_deck": "artifacts/starting-deck.pptx",
+  "entries": [
+    {
+      "slide": 1,
+      "op": "new",
+      "source_slide": null,
+      "from_title": null,
+      "to_title": "Sleep and Memory Consolidation",
+      "reason": "added to meet the requested narrative and slide count",
+      "role": "title"
+    },
+    {
+      "slide": 2,
+      "op": "new",
+      "source_slide": null,
+      "from_title": null,
+      "to_title": "Sleep is thought to support memory consolidation",
+      "reason": "added to meet the requested narrative and slide count",
+      "role": "background"
+    },
+    {
+      "slide": 3,
+      "op": "new",
+      "source_slide": null,
+      "from_title": null,
+      "to_title": "Does a night of sleep improve recall?",
+      "reason": "added to meet the requested narrative and slide count",
+      "role": "question"
+    },
+    {
+      "slide": 4,
+      "op": "new",
+      "source_slide": null,
+      "from_title": null,
+      "to_title": "Randomized crossover with 8 weeks of testing",
+      "reason": "added to meet the requested narrative and slide count",
+      "role": "methods"
+    },
+    {
+      "slide": 5,
+      "op": "new",
+      "source_slide": null,
+      "from_title": null,
+      "to_title": "Sleep was associated with higher recall",
+      "reason": "added to meet the requested narrative and slide count",
+      "role": "results"
+    },
+    {
+      "slide": 6,
+      "op": "new",
+      "source_slide": null,
+      "from_title": null,
+      "to_title": "Recall accuracy by condition",
+      "reason": "added to meet the requested narrative and slide count",
+      "role": "figure"
+    },
+    {
+      "slide": 7,
+      "op": "new",
+      "source_slide": null,
+      "from_title": null,
+      "to_title": "Limitations: small, single-site, short follow-up",
+      "reason": "added to meet the requested narrative and slide count",
+      "role": "limitations"
+    },
+    {
+      "slide": 8,
+      "op": "new",
+      "source_slide": null,
+      "from_title": null,
+      "to_title": "Sleep was associated with higher recall in this sample",
+      "reason": "added to meet the requested narrative and slide count",
+      "role": "conclusion"
+    }
+  ],
+  "dropped_base_slides": [],
+  "notes": [
+    "removed 1 pre-existing slide(s) from the template (keep_template_slides=false)"
+  ]
+}

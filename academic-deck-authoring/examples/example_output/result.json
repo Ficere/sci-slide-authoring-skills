@@ -1,0 +1,655 @@
+{
+  "case_id": "SYN-GEN-001",
+  "status": "partial",
+  "editable_source": "presentation.pptx",
+  "export_artifact": "presentation.pdf",
+  "content_map": [
+    {
+      "slide": 1,
+      "role": "title",
+      "title": "Sleep and Memory Consolidation",
+      "claims": [
+        {
+          "text": "Sleep and Memory Consolidation",
+          "kind": "title",
+          "refs": [
+            "P12"
+          ]
+        }
+      ],
+      "source_refs": [
+        "P12"
+      ],
+      "visual": null,
+      "template_layout": "Title Slide",
+      "notes_excerpt": "Introduce the study and why sleep matters for memory."
+    },
+    {
+      "slide": 2,
+      "role": "background",
+      "title": "Sleep is thought to support memory consolidation",
+      "claims": [
+        {
+          "text": "Sleep is thought to support memory consolidation",
+          "kind": "title",
+          "refs": [
+            "P4"
+          ]
+        },
+        {
+          "text": "Prior work reported a sleep benefit for declarative recall.",
+          "kind": "bullet",
+          "refs": [
+            "P4"
+          ]
+        },
+        {
+          "text": "Earlier samples were small and follow-up varied.",
+          "kind": "bullet",
+          "refs": [
+            "P4"
+          ]
+        }
+      ],
+      "source_refs": [
+        "P4"
+      ],
+      "visual": null,
+      "template_layout": "Title and Content",
+      "notes_excerpt": "Frame the open question with the two prior limitations."
+    },
+    {
+      "slide": 3,
+      "role": "question",
+      "title": "Does a night of sleep improve recall?",
+      "claims": [
+        {
+          "text": "Does a night of sleep improve recall?",
+          "kind": "title",
+          "refs": [
+            "P6",
+            "P5"
+          ]
+        },
+        {
+          "text": "Compare recall after sleep vs wake in the same adults.",
+          "kind": "bullet",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "Measure recall accuracy as proportion correct.",
+          "kind": "bullet",
+          "refs": [
+            "P5"
+          ]
+        }
+      ],
+      "source_refs": [
+        "P6",
+        "P5"
+      ],
+      "visual": null,
+      "template_layout": "Title and Content",
+      "notes_excerpt": "State the question in one sentence before methods."
+    },
+    {
+      "slide": 4,
+      "role": "methods",
+      "title": "Randomized crossover with 8 weeks of testing",
+      "claims": [
+        {
+          "text": "Randomized crossover with 8 weeks of testing",
+          "kind": "title",
+          "refs": [
+            "P5"
+          ]
+        },
+        {
+          "text": "48 healthy adults completed both conditions.",
+          "kind": "bullet",
+          "refs": [
+            "P5"
+          ]
+        },
+        {
+          "text": "Each participant learned a word list before sleep or wake.",
+          "kind": "bullet",
+          "refs": [
+            "P5"
+          ]
+        },
+        {
+          "text": "Paired t-test compared recall accuracy.",
+          "kind": "bullet",
+          "refs": [
+            "P5"
+          ]
+        }
+      ],
+      "source_refs": [
+        "P5"
+      ],
+      "visual": null,
+      "template_layout": "Title and Content",
+      "notes_excerpt": "Keep methods to three points; mention the crossover design."
+    },
+    {
+      "slide": 5,
+      "role": "results",
+      "title": "Sleep was associated with higher recall",
+      "claims": [
+        {
+          "text": "Sleep was associated with higher recall",
+          "kind": "title",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "Recall accuracy was 0.82 after sleep and 0.71 after wake.",
+          "kind": "bullet",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "The difference was significant (p = 0.003, n = 48).",
+          "kind": "bullet",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "The direction was consistent across the 8 weeks.",
+          "kind": "bullet",
+          "refs": [
+            "P6"
+          ]
+        }
+      ],
+      "source_refs": [
+        "P6"
+      ],
+      "visual": null,
+      "template_layout": "Title and Content",
+      "notes_excerpt": "Read the two means first, then the p value; do not say 'proves'."
+    },
+    {
+      "slide": 6,
+      "role": "figure",
+      "title": "Recall accuracy by condition",
+      "claims": [
+        {
+          "text": "Recall accuracy by condition",
+          "kind": "title",
+          "refs": [
+            "P6",
+            "Fig. 1"
+          ]
+        },
+        {
+          "text": "Sleep condition 0.82 vs wake 0.71.",
+          "kind": "bullet",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "Bars show mean recall accuracy.",
+          "kind": "bullet",
+          "refs": [
+            "Fig. 1"
+          ]
+        }
+      ],
+      "source_refs": [
+        "P6",
+        "Fig. 1"
+      ],
+      "visual": {
+        "kind": "figure",
+        "source": "Fig. 1",
+        "caption": "Fig. 1: Recall accuracy (mean proportion correct) after sleep and wake conditions.",
+        "image": "/Users/dp/Coding/Arena/batch/harbor_sweep/ppt-6ad93034/work/_selfcheck/gen/input/artifacts/figure1.png",
+        "table_rows": null,
+        "refs": [
+          "Fig. 1"
+        ]
+      },
+      "template_layout": "Title and Content",
+      "notes_excerpt": "Point to the figure; the synthetic bars are illustrative of the reported means."
+    },
+    {
+      "slide": 7,
+      "role": "limitations",
+      "title": "Limitations: small, single-site, short follow-up",
+      "claims": [
+        {
+          "text": "Limitations: small, single-site, short follow-up",
+          "kind": "title",
+          "refs": [
+            "P10"
+          ]
+        },
+        {
+          "text": "Sample was small and from one site.",
+          "kind": "bullet",
+          "refs": [
+            "P10"
+          ]
+        },
+        {
+          "text": "8 weeks may not reflect long-term retention.",
+          "kind": "bullet",
+          "refs": [
+            "P10"
+          ]
+        },
+        {
+          "text": "Sleep architecture was not measured.",
+          "kind": "bullet",
+          "refs": [
+            "P10"
+          ]
+        }
+      ],
+      "source_refs": [
+        "P10"
+      ],
+      "visual": null,
+      "template_layout": "Title and Content",
+      "notes_excerpt": "Be explicit that the data are associational and the sample is small."
+    },
+    {
+      "slide": 8,
+      "role": "conclusion",
+      "title": "Sleep was associated with higher recall in this sample",
+      "claims": [
+        {
+          "text": "Sleep was associated with higher recall in this sample",
+          "kind": "title",
+          "refs": [
+            "P3",
+            "P10"
+          ]
+        },
+        {
+          "text": "Larger multi-site studies are needed before causal claims.",
+          "kind": "bullet",
+          "refs": [
+            "P3"
+          ]
+        },
+        {
+          "text": "The next step is measuring sleep architecture.",
+          "kind": "bullet",
+          "refs": [
+            "P10"
+          ]
+        }
+      ],
+      "source_refs": [
+        "P3",
+        "P10"
+      ],
+      "visual": null,
+      "template_layout": "Title and Content",
+      "notes_excerpt": "Close on the claim boundary and the next study."
+    }
+  ],
+  "compliance_checks": [
+    {
+      "id": "P01_plan_present",
+      "check": "slide_plan.json present and well-formed",
+      "status": "pass",
+      "detail": "8 final slides (0 delete ops)"
+    },
+    {
+      "id": "P02_case_id",
+      "check": "meta.case_id matches workorder case_id",
+      "status": "pass",
+      "detail": "SYN-GEN-001"
+    },
+    {
+      "id": "P03_slide_count",
+      "check": "final slide count matches the workorder",
+      "status": "pass",
+      "detail": "8 == 8"
+    },
+    {
+      "id": "P04_plan_schema",
+      "check": "slide schema, titles, bullet limits",
+      "status": "pass",
+      "detail": "8 slides"
+    },
+    {
+      "id": "P05_notes",
+      "check": "speaker notes on every content slide",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P06_length",
+      "check": "text length / overflow risk",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P07_roles",
+      "check": "deck opens with a title slide",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P08_required_sections",
+      "check": "workorder required sections covered",
+      "status": "pass",
+      "detail": "none specified"
+    },
+    {
+      "id": "P09_preserve_strings",
+      "check": "required preserved text present",
+      "status": "pass",
+      "detail": "1 items"
+    },
+    {
+      "id": "P10_evidence_refs",
+      "check": "every content slide maps to a source locator",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P11_numbers",
+      "check": "numbers on slides trace to source material",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P12_visuals",
+      "check": "visual sources match actual figures/tables",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P13_time",
+      "check": "talk fits the time budget",
+      "status": "pass",
+      "detail": "10.0/10 min"
+    },
+    {
+      "id": "P15_language",
+      "check": "output language matches workorder",
+      "status": "pass",
+      "detail": "en (technical terms allowed)"
+    },
+    {
+      "id": "O01_deck_exists",
+      "check": "editable presentation.pptx exists",
+      "status": "pass",
+      "detail": "50943 bytes, 8 slide parts"
+    },
+    {
+      "id": "O02_deck_opens",
+      "check": "deck opens with python-pptx",
+      "status": "pass",
+      "detail": "8 slides"
+    },
+    {
+      "id": "O03_slide_count",
+      "check": "deck slide count equals the workorder target",
+      "status": "pass",
+      "detail": "8 slides"
+    },
+    {
+      "id": "O04_content",
+      "check": "deck content matches the approved plan",
+      "status": "pass",
+      "detail": "8 slides"
+    },
+    {
+      "id": "O05_notes",
+      "check": "speaker notes present in the deck",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "O06_template",
+      "check": "deck inherits the target template/base deck layouts",
+      "status": "pass",
+      "detail": "layouts used: ['Title Slide', 'Title and Content']; size kept"
+    },
+    {
+      "id": "O07_visuals",
+      "check": "no invented pictures/charts",
+      "status": "pass",
+      "detail": "1 pictures, 0 tables (planned images 1)"
+    },
+    {
+      "id": "O08_pdf",
+      "check": "exported PDF exists",
+      "status": "warn",
+      "detail": "5599 bytes; text-only fallback (no LibreOffice)"
+    },
+    {
+      "id": "O09_result",
+      "check": "result.json present with all contract fields",
+      "status": "pass",
+      "detail": "10 fields"
+    },
+    {
+      "id": "O10_case_id",
+      "check": "result.case_id matches the input case_id",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "O11_status",
+      "check": "result.status is honest about degradations",
+      "status": "pass",
+      "detail": "partial"
+    },
+    {
+      "id": "O12_artifacts",
+      "check": "declared artifacts exist",
+      "status": "pass",
+      "detail": "presentation.pptx, presentation.pdf"
+    },
+    {
+      "id": "O13_content_map",
+      "check": "content_map has per-slide evidence",
+      "status": "pass",
+      "detail": "8 entries"
+    },
+    {
+      "id": "O14_compliance",
+      "check": "compliance_checks present",
+      "status": "pass",
+      "detail": "14 items"
+    },
+    {
+      "id": "O15_exceptions",
+      "check": "exceptions is a list (possibly empty)",
+      "status": "pass",
+      "detail": "2 items"
+    }
+  ],
+  "exceptions": [
+    {
+      "code": "PDF_TEXT_FALLBACK",
+      "severity": "warn",
+      "message": "No LibreOffice/unoconv available: presentation.pdf is a valid text-only fallback, not a true rendering",
+      "detail": "no soffice/libreoffice on PATH",
+      "action": "Open presentation.pptx in PowerPoint/LibreOffice to verify layout; install soffice to get a rendered PDF"
+    },
+    {
+      "code": "TEMPLATE_SLIDES_REMOVED",
+      "severity": "info",
+      "message": "removed 1 pre-existing slide(s) from the template (keep_template_slides=false)",
+      "detail": "",
+      "action": ""
+    }
+  ],
+  "slide_plan": "slide_plan.json",
+  "time_plan": {
+    "duration_min": 10.0,
+    "total_allocated_min": 10.0,
+    "within_budget": true,
+    "per_slide": [
+      {
+        "slide": 1,
+        "role": "title",
+        "title": "Sleep and Memory Consolidation",
+        "time_min": 0.8
+      },
+      {
+        "slide": 2,
+        "role": "background",
+        "title": "Sleep is thought to support memory consolidation",
+        "time_min": 1.2
+      },
+      {
+        "slide": 3,
+        "role": "question",
+        "title": "Does a night of sleep improve recall?",
+        "time_min": 1.0
+      },
+      {
+        "slide": 4,
+        "role": "methods",
+        "title": "Randomized crossover with 8 weeks of testing",
+        "time_min": 1.4
+      },
+      {
+        "slide": 5,
+        "role": "results",
+        "title": "Sleep was associated with higher recall",
+        "time_min": 1.8
+      },
+      {
+        "slide": 6,
+        "role": "figure",
+        "title": "Recall accuracy by condition",
+        "time_min": 1.4
+      },
+      {
+        "slide": 7,
+        "role": "limitations",
+        "title": "Limitations: small, single-site, short follow-up",
+        "time_min": 1.2
+      },
+      {
+        "slide": 8,
+        "role": "conclusion",
+        "title": "Sleep was associated with higher recall in this sample",
+        "time_min": 1.2
+      }
+    ]
+  },
+  "change_log": {
+    "mode": "generate",
+    "template": "artifacts/target-template.pptx",
+    "base_deck": "artifacts/starting-deck.pptx",
+    "entries": [
+      {
+        "slide": 1,
+        "op": "new",
+        "source_slide": null,
+        "from_title": null,
+        "to_title": "Sleep and Memory Consolidation",
+        "reason": "added to meet the requested narrative and slide count",
+        "role": "title"
+      },
+      {
+        "slide": 2,
+        "op": "new",
+        "source_slide": null,
+        "from_title": null,
+        "to_title": "Sleep is thought to support memory consolidation",
+        "reason": "added to meet the requested narrative and slide count",
+        "role": "background"
+      },
+      {
+        "slide": 3,
+        "op": "new",
+        "source_slide": null,
+        "from_title": null,
+        "to_title": "Does a night of sleep improve recall?",
+        "reason": "added to meet the requested narrative and slide count",
+        "role": "question"
+      },
+      {
+        "slide": 4,
+        "op": "new",
+        "source_slide": null,
+        "from_title": null,
+        "to_title": "Randomized crossover with 8 weeks of testing",
+        "reason": "added to meet the requested narrative and slide count",
+        "role": "methods"
+      },
+      {
+        "slide": 5,
+        "op": "new",
+        "source_slide": null,
+        "from_title": null,
+        "to_title": "Sleep was associated with higher recall",
+        "reason": "added to meet the requested narrative and slide count",
+        "role": "results"
+      },
+      {
+        "slide": 6,
+        "op": "new",
+        "source_slide": null,
+        "from_title": null,
+        "to_title": "Recall accuracy by condition",
+        "reason": "added to meet the requested narrative and slide count",
+        "role": "figure"
+      },
+      {
+        "slide": 7,
+        "op": "new",
+        "source_slide": null,
+        "from_title": null,
+        "to_title": "Limitations: small, single-site, short follow-up",
+        "reason": "added to meet the requested narrative and slide count",
+        "role": "limitations"
+      },
+      {
+        "slide": 8,
+        "op": "new",
+        "source_slide": null,
+        "from_title": null,
+        "to_title": "Sleep was associated with higher recall in this sample",
+        "reason": "added to meet the requested narrative and slide count",
+        "role": "conclusion"
+      }
+    ],
+    "dropped_base_slides": [],
+    "notes": [
+      "removed 1 pre-existing slide(s) from the template (keep_template_slides=false)"
+    ]
+  },
+  "pipeline_version": "1.0.0",
+  "mode": "generate",
+  "slide_count": 8,
+  "artifacts": {
+    "editable": "presentation.pptx",
+    "pdf": "presentation.pdf",
+    "plan": "presentation_plan.md",
+    "plan_json": "slide_plan.json",
+    "content_map": "content_map.json",
+    "compliance_checks": "compliance_checks.json",
+    "exceptions": "exceptions.json",
+    "change_log": "change_log.json",
+    "change_log_md": "change_log.md",
+    "time_plan": "time_plan.json"
+  },
+  "summary": {
+    "checks_pass": 28,
+    "checks_warn": 1,
+    "checks_fail": 0,
+    "export_method": "fallback_text_pdf",
+    "slides": 8
+  }
+}

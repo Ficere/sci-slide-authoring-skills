@@ -1,0 +1,55 @@
+{
+  "duration_min": 10.0,
+  "total_allocated_min": 10.0,
+  "within_budget": true,
+  "per_slide": [
+    {
+      "slide": 1,
+      "role": "title",
+      "title": "Sleep and Memory Consolidation",
+      "time_min": 0.8
+    },
+    {
+      "slide": 2,
+      "role": "background",
+      "title": "Sleep is thought to support memory consolidation",
+      "time_min": 1.2
+    },
+    {
+      "slide": 3,
+      "role": "question",
+      "title": "Does a night of sleep improve recall?",
+      "time_min": 1.0
+    },
+    {
+      "slide": 4,
+      "role": "methods",
+      "title": "Randomized crossover with 8 weeks of testing",
+      "time_min": 1.4
+    },
+    {
+      "slide": 5,
+      "role": "results",
+      "title": "Sleep was associated with higher recall",
+      "time_min": 1.8
+    },
+    {
+      "slide": 6,
+      "role": "figure",
+      "title": "Recall accuracy by condition",
+      "time_min": 1.4
+    },
+    {
+      "slide": 7,
+      "role": "limitations",
+      "title": "Limitations: small, single-site, short follow-up",
+      "time_min": 1.2
+    },
+    {
+      "slide": 8,
+      "role": "conclusion",
+      "title": "Sleep was associated with higher recall in this sample",
+      "time_min": 1.2
+    }
+  ]
+}

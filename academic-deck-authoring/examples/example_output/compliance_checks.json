@@ -1,0 +1,179 @@
+{
+  "case_id": "SYN-GEN-001",
+  "checks": [
+    {
+      "id": "P01_plan_present",
+      "check": "slide_plan.json present and well-formed",
+      "status": "pass",
+      "detail": "8 final slides (0 delete ops)"
+    },
+    {
+      "id": "P02_case_id",
+      "check": "meta.case_id matches workorder case_id",
+      "status": "pass",
+      "detail": "SYN-GEN-001"
+    },
+    {
+      "id": "P03_slide_count",
+      "check": "final slide count matches the workorder",
+      "status": "pass",
+      "detail": "8 == 8"
+    },
+    {
+      "id": "P04_plan_schema",
+      "check": "slide schema, titles, bullet limits",
+      "status": "pass",
+      "detail": "8 slides"
+    },
+    {
+      "id": "P05_notes",
+      "check": "speaker notes on every content slide",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P06_length",
+      "check": "text length / overflow risk",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P07_roles",
+      "check": "deck opens with a title slide",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P08_required_sections",
+      "check": "workorder required sections covered",
+      "status": "pass",
+      "detail": "none specified"
+    },
+    {
+      "id": "P09_preserve_strings",
+      "check": "required preserved text present",
+      "status": "pass",
+      "detail": "1 items"
+    },
+    {
+      "id": "P10_evidence_refs",
+      "check": "every content slide maps to a source locator",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P11_numbers",
+      "check": "numbers on slides trace to source material",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P12_visuals",
+      "check": "visual sources match actual figures/tables",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "P13_time",
+      "check": "talk fits the time budget",
+      "status": "pass",
+      "detail": "10.0/10 min"
+    },
+    {
+      "id": "P15_language",
+      "check": "output language matches workorder",
+      "status": "pass",
+      "detail": "en (technical terms allowed)"
+    },
+    {
+      "id": "O01_deck_exists",
+      "check": "editable presentation.pptx exists",
+      "status": "pass",
+      "detail": "50943 bytes, 8 slide parts"
+    },
+    {
+      "id": "O02_deck_opens",
+      "check": "deck opens with python-pptx",
+      "status": "pass",
+      "detail": "8 slides"
+    },
+    {
+      "id": "O03_slide_count",
+      "check": "deck slide count equals the workorder target",
+      "status": "pass",
+      "detail": "8 slides"
+    },
+    {
+      "id": "O04_content",
+      "check": "deck content matches the approved plan",
+      "status": "pass",
+      "detail": "8 slides"
+    },
+    {
+      "id": "O05_notes",
+      "check": "speaker notes present in the deck",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "O06_template",
+      "check": "deck inherits the target template/base deck layouts",
+      "status": "pass",
+      "detail": "layouts used: ['Title Slide', 'Title and Content']; size kept"
+    },
+    {
+      "id": "O07_visuals",
+      "check": "no invented pictures/charts",
+      "status": "pass",
+      "detail": "1 pictures, 0 tables (planned images 1)"
+    },
+    {
+      "id": "O08_pdf",
+      "check": "exported PDF exists",
+      "status": "warn",
+      "detail": "5599 bytes; text-only fallback (no LibreOffice)"
+    },
+    {
+      "id": "O09_result",
+      "check": "result.json present with all contract fields",
+      "status": "pass",
+      "detail": "10 fields"
+    },
+    {
+      "id": "O10_case_id",
+      "check": "result.case_id matches the input case_id",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "O11_status",
+      "check": "result.status is honest about degradations",
+      "status": "pass",
+      "detail": "partial"
+    },
+    {
+      "id": "O12_artifacts",
+      "check": "declared artifacts exist",
+      "status": "pass",
+      "detail": "presentation.pptx, presentation.pdf"
+    },
+    {
+      "id": "O13_content_map",
+      "check": "content_map has per-slide evidence",
+      "status": "pass",
+      "detail": "8 entries"
+    },
+    {
+      "id": "O14_compliance",
+      "check": "compliance_checks present",
+      "status": "pass",
+      "detail": "14 items"
+    },
+    {
+      "id": "O15_exceptions",
+      "check": "exceptions is a list (possibly empty)",
+      "status": "pass",
+      "detail": "2 items"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "SYN-GEN-001",
+  "exceptions": [
+    {
+      "code": "PDF_TEXT_FALLBACK",
+      "severity": "warn",
+      "message": "No LibreOffice/unoconv available: presentation.pdf is a valid text-only fallback, not a true rendering",
+      "detail": "no soffice/libreoffice on PATH",
+      "action": "Open presentation.pptx in PowerPoint/LibreOffice to verify layout; install soffice to get a rendered PDF"
+    },
+    {
+      "code": "TEMPLATE_SLIDES_REMOVED",
+      "severity": "info",
+      "message": "removed 1 pre-existing slide(s) from the template (keep_template_slides=false)",
+      "detail": "",
+      "action": ""
+    }
+  ]
+}

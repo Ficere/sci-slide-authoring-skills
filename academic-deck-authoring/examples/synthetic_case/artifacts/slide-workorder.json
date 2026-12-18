@@ -1,0 +1,28 @@
+{
+  "case_id": "SYN-GEN-001",
+  "mode": "generate",
+  "slide_count": 8,
+  "audience": "internal lab meeting",
+  "duration_min": 10,
+  "language": "en",
+  "template": "artifacts/target-template.pptx",
+  "template_inheritance": true,
+  "source_preservation": [
+    "numbers and figure captions must match the paper"
+  ],
+  "must_include": [
+    "limitations"
+  ],
+  "output_contract": [
+    "case_id",
+    "status",
+    "editable_source",
+    "export_artifact",
+    "content_map",
+    "compliance_checks",
+    "exceptions",
+    "slide_plan",
+    "time_plan",
+    "change_log"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "case_id": "SYN-GEN-001",
+    "mode": "generate",
+    "target_slide_count": 8,
+    "audience": "internal lab meeting",
+    "duration_min": 10,
+    "language": "en",
+    "template": "/Users/dp/Coding/Arena/batch/harbor_sweep/ppt-6ad93034/work/_selfcheck/gen/input/artifacts/target-template.pptx",
+    "case_id_note": "synthetic",
+    "globals": {
+      "page_numbers": true
+    }
+  },
+  "slides": [
+    {
+      "role": "title",
+      "title": "Sleep and Memory Consolidation",
+      "subtitle": "Synthetic randomized crossover study · lab meeting",
+      "notes": "Introduce the study and why sleep matters for memory.",
+      "source_refs": [
+        "P12"
+      ],
+      "time_min": 0.8
+    },
+    {
+      "role": "background",
+      "title": "Sleep is thought to support memory consolidation",
+      "bullets": [
+        {
+          "text": "Prior work reported a sleep benefit for declarative recall.",
+          "refs": [
+            "P4"
+          ]
+        },
+        {
+          "text": "Earlier samples were small and follow-up varied.",
+          "refs": [
+            "P4"
+          ]
+        }
+      ],
+      "notes": "Frame the open question with the two prior limitations.",
+      "source_refs": [
+        "P4"
+      ],
+      "time_min": 1.2
+    },
+    {
+      "role": "question",
+      "title": "Does a night of sleep improve recall?",
+      "bullets": [
+        {
+          "text": "Compare recall after sleep vs wake in the same adults.",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "Measure recall accuracy as proportion correct.",
+          "refs": [
+            "P5"
+          ]
+        }
+      ],
+      "notes": "State the question in one sentence before methods.",
+      "source_refs": [
+        "P6",
+        "P5"
+      ],
+      "time_min": 1.0
+    },
+    {
+      "role": "methods",
+      "title": "Randomized crossover with 8 weeks of testing",
+      "bullets": [
+        {
+          "text": "48 healthy adults completed both conditions.",
+          "refs": [
+            "P5"
+          ]
+        },
+        {
+          "text": "Each participant learned a word list before sleep or wake.",
+          "refs": [
+            "P5"
+          ]
+        },
+        {
+          "text": "Paired t-test compared recall accuracy.",
+          "refs": [
+            "P5"
+          ]
+        }
+      ],
+      "notes": "Keep methods to three points; mention the crossover design.",
+      "source_refs": [
+        "P5"
+      ],
+      "numbers": [
+        "48",
+        "8"
+      ],
+      "time_min": 1.4
+    },
+    {
+      "role": "results",
+      "title": "Sleep was associated with higher recall",
+      "bullets": [
+        {
+          "text": "Recall accuracy was 0.82 after sleep and 0.71 after wake.",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "The difference was significant (p = 0.003, n = 48).",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "The direction was consistent across the 8 weeks.",
+          "refs": [
+            "P6"
+          ]
+        }
+      ],
+      "notes": "Read the two means first, then the p value; do not say 'proves'.",
+      "source_refs": [
+        "P6"
+      ],
+      "numbers": [
+        "0.82",
+        "0.71",
+        "0.003",
+        "48"
+      ],
+      "time_min": 1.8
+    },
+    {
+      "role": "figure",
+      "title": "Recall accuracy by condition",
+      "bullets": [
+        {
+          "text": "Sleep condition 0.82 vs wake 0.71.",
+          "refs": [
+            "P6"
+          ]
+        },
+        {
+          "text": "Bars show mean recall accuracy.",
+          "refs": [
+            "Fig. 1"
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "figure",
+        "source": "Fig. 1",
+        "caption": "Fig. 1: Recall accuracy (mean proportion correct) after sleep and wake conditions.",
+        "image": "/Users/dp/Coding/Arena/batch/harbor_sweep/ppt-6ad93034/work/_selfcheck/gen/input/artifacts/figure1.png"
+      },
+      "notes": "Point to the figure; the synthetic bars are illustrative of the reported means.",
+      "source_refs": [
+        "P6",
+        "Fig. 1"
+      ],
+      "time_min": 1.4
+    },
+    {
+      "role": "limitations",
+      "title": "Limitations: small, single-site, short follow-up",
+      "bullets": [
+        {
+          "text": "Sample was small and from one site.",
+          "refs": [
+            "P10"
+          ]
+        },
+        {
+          "text": "8 weeks may not reflect long-term retention.",
+          "refs": [
+            "P10"
+          ]
+        },
+        {
+          "text": "Sleep architecture was not measured.",
+          "refs": [
+            "P10"
+          ]
+        }
+      ],
+      "notes": "Be explicit that the data are associational and the sample is small.",
+      "source_refs": [
+        "P10"
+      ],
+      "time_min": 1.2
+    },
+    {
+      "role": "conclusion",
+      "title": "Sleep was associated with higher recall in this sample",
+      "bullets": [
+        {
+          "text": "Larger multi-site studies are needed before causal claims.",
+          "refs": [
+            "P3"
+          ]
+        },
+        {
+          "text": "The next step is measuring sleep architecture.",
+          "refs": [
+            "P10"
+          ]
+        }
+      ],
+      "notes": "Close on the claim boundary and the next study.",
+      "source_refs": [
+        "P3",
+        "P10"
+      ],
+      "time_min": 1.2
+    }
+  ]
+}
